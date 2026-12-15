@@ -2408,7 +2408,7 @@
       })();
     </script>
   <div id="iria-guia" style="position:fixed;right:14px;bottom:14px;z-index:999;font-family:inherit">
-<div id="iria-panel" hidden style="background:#fff;color:#14333a;border:3px solid #10555D;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px;width:min(320px,86vw);margin-bottom:10px">
+<div id="iria-panel" hidden style="background:#FFF8E8;color:#102A30;border:4px solid #A44C3D;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px;width:min(320px,86vw);margin-bottom:10px">
 <p style="margin:0 0 10px;font-weight:900;color:#10555D">Hola, soy Iria 👋 ¿De qué especialidad eres?</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px">
 <button onclick="iriaResp('PT')" style="border:2px solid #0AAEBB;background:#eefafa;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">PT</button>
@@ -2417,19 +2417,25 @@
 <button onclick="iriaResp('Educación Física')" style="border:2px solid #0AAEBB;background:#eefafa;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Educación Física</button>
 <button onclick="iriaResp('gratis')" style="border:2px solid #A44C3D;background:#fff3ef;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Empezar gratis</button>
 <button onclick="iriaResp('hacemos')" style="border:2px solid #A44C3D;background:#fff3ef;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Qué hacemos</button>
+<button onclick="iriaResp('convocatorias')" style="border:2px solid #10555D;background:#e8f4f4;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer;color:#102A30">Convocatorias</button>
+<button onclick="iriaResp('profes')" style="border:2px solid #10555D;background:#e8f4f4;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer;color:#102A30">Profes y centros</button>
+<button onclick="iriaResp('precios')" style="border:2px solid #10555D;background:#e8f4f4;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer;color:#102A30">Precios</button>
 </div>
 <p id="iria-respuesta" style="margin:12px 0 0;line-height:1.45"></p>
 <a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20empezar%20gratis" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:10px 16px">Hablar con Iria por WhatsApp</a>
 </div>
 <button onclick="document.getElementById('iria-panel').hidden=!document.getElementById('iria-panel').hidden" aria-label="Hola, soy Iria, empieza aquí" style="display:flex;align-items:flex-end;gap:8px;background:none;border:none;cursor:pointer;padding:0">
-<span style="background:#fff;color:#10555D;font-weight:900;border:3px solid #A44C3D;border-radius:18px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25)">Hola, soy Iria 👋<br>Empieza aquí</span>
+<span style="background:#FFD166;color:#102A30;font-weight:900;border:4px solid #A44C3D;font-size:18px;border-radius:18px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25)">Hola, soy Iria 👋<br>Empieza aquí</span>
 <img src="assets/iria-guia.jpg" alt="Iria, tu docente en Magisterio Formación 360" style="width:92px;height:150px;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.3)">
 </button>
 </div>
 <script>
 function iriaResp(x){var r=document.getElementById('iria-respuesta');
-if(x==='gratis'){r.textContent='Empieza gratis con el aula de práctica (código omvbzlb2) y los 12 cuadernos descargables de esta web.';}
-else if(x==='hacemos'){r.textContent='Somos tu academia de oposiciones de Maestros: temario, supuestos con casos reales, programación, defensa oral y método neuroinclusivo hasta tu primer año.';}
+if(x==='gratis'){r.textContent='Empieza gratis: aula de práctica en Classroom con código omvbzlb2, Unidad 01 de PT, flashcards, supuesto guiado y 12 cuadernos descargables (147 páginas) en esta web.';}
+else if(x==='hacemos'){r.textContent='Somos tu academia de oposiciones de Maestros: PT, Primaria, Infantil y Educación Física. Temario, supuestos con casos reales corregidos, programación, defensa oral, simulacros, método neuroinclusivo y acompañamiento hasta tu primer año.';}
+else if(x==='convocatorias'){r.textContent='Andalucía 2027: 8 especialidades anunciadas y 806 plazas aprobadas, convocatoria aún sin publicar en BOJA. Castilla y León: solicitudes hasta el 17 de diciembre a las 23:59. Te aviso por WhatsApp cuando salga tu convocatoria.';}
+else if(x==='profes'){r.textContent='También formamos a profes en activo y centros: neurodivergencia, inclusión y DUA, aula emocional, metodologías activas e IA práctica.';}
+else if(x==='precios'){r.textContent='Empieza gratis con el aula y los 12 cuadernos. Para tu nivel y precio fundador, habla conmigo por WhatsApp y te lo explico según tu especialidad.';}
 else{r.textContent='Perfecto, '+x+'. Te preparo el plan gratis para tu especialidad: pulsa Hablar con Iria y dime tu comunidad.';}}
 </script>
 </body>
