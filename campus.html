@@ -29,7 +29,7 @@ main{padding:24px;max-width:1180px;width:100%;margin:auto}
 <div class="top"><b>🎓 Campus virtual Magisterio 360</b><span>PT · Primaria · Infantil · Ed. Física</span></div>
 <div class="layout">
 <nav class="side"><img src="assets/iria-guia.jpg" alt="Iria, tu docente"><strong>Hola, soy Iria 👋</strong>
-<a class="act" href="#inicio">🏠 Inicio</a><a href="#cursos">📚 Mis cursos</a><a href="#aula">🏫 Aula de prueba PT</a><a href="#academia">🎓 La academia</a><a href="#cuadernos">📥 Cuadernos gratis</a><a href="#convocatorias">📣 Convocatorias</a><a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20entrar%20en%20el%20campus" target="_blank" rel="noopener">💬 Hablar con Iria</a></nav>
+<a class="act" href="#inicio">🏠 Inicio</a><a href="#cursos">📚 Mis cursos</a><a href="#aula">🏫 Aula de prueba PT</a><a href="#clase">🎬 Clase virtual</a><a href="#academia">🎓 La academia</a><a href="#cuadernos">📥 Cuadernos gratis</a><a href="#convocatorias">📣 Convocatorias</a><a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20entrar%20en%20el%20campus" target="_blank" rel="noopener">💬 Hablar con Iria</a></nav>
 <main id="inicio">
 <section class="hero"><h1>Tu campus virtual</h1><p>Entra, elige tu curso y sigue tu progreso. Sin registrarte en ningún sitio externo.</p></section>
 
@@ -48,6 +48,22 @@ main{padding:24px;max-width:1180px;width:100%;margin:auto}
 <a class="btn" href="assets/129fe4092397.pdf">⬇ Unidad 01 + flashcards</a>
 <a class="btn btn2" href="assets/5779949fa3da.pdf">⬇ Pack Opositor PRO</a></section>
 
+<section class="panel" id="clase"><span class="tag">Clase virtual · Ejemplo</span>
+<h2>🎬 Clase 1 · TDAH y dislexia: acceder al texto</h2>
+<div style="background:#062F36;color:#fff;border-radius:18px;padding:34px 22px;text-align:center">
+<div style="font-size:4rem">▶️</div><strong style="font-size:1.4rem">Vídeo de la clase con Iria</strong>
+<p style="color:#FFD166;font-weight:800">12 minutos · con subtítulos y transcripción</p></div>
+<h3>En esta clase</h3><ol>
+<li>Por qué Inés se pierde: cuatro instrucciones y una página densa</li>
+<li>Trocear la consigna y darla también escrita</li>
+<li>Evaluar comprensión sin que la lectura lo tape todo</li></ol>
+<h3>🃏 Flashcard de repaso</h3>
+<div id="flash" style="background:#FFD166;border:3px solid #A44C3D;border-radius:16px;padding:20px;font-weight:900;cursor:pointer" onclick="this.textContent=(this.dataset.r==='1')?'¿Qué va primero: la barrera o el ajuste? Pulsa para ver la respuesta':'Primero la barrera: si no la nombras, el ajuste es un parche.';this.dataset.r=(this.dataset.r==='1')?'0':'1'">¿Qué va primero: la barrera o el ajuste? Pulsa para ver la respuesta</div>
+<h3>✅ Mini test</h3><p>Si una alumna comprende al escuchar pero no al leer, ¿qué evalúas primero?</p>
+<button class="btn btn2" onclick="document.getElementById('resp').textContent='✅ Exacto: primero el acceso al texto, después la comprensión.'">El acceso al texto</button>
+<button class="btn" onclick="document.getElementById('resp').textContent='Casi: si el acceso falla, la comprensión queda tapada. Prueba la otra.'">Solo la comprensión</button>
+<p id="resp" style="font-weight:900"></p>
+<a class="btn" href="assets/129fe4092397.pdf">⬇ Material de la clase en PDF</a></section>
 <section class="panel" id="academia"><h2>🎓 La academia, zona a zona</h2>
 <button class="btn" onclick="ver('m-academia')">👀 Ver muestra</button>
 <div class="muestra" id="m-academia"><ul>
