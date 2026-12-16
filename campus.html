@@ -8,9 +8,9 @@ header{background:linear-gradient(135deg,#062F36,#10555D 55%,#006D7A);color:#fff
 .card h2{color:#062F36;margin-top:0;font-size:1.9rem;line-height:1.1}
 .btn{display:inline-block;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;padding:11px 16px;border-radius:999px;border:none;cursor:pointer;font-size:1rem}
 .btn2{background:#10555D}
-.guia{display:flex;gap:18px;align-items:center;max-width:1150px;margin:10px auto;padding:0 24px}
-.guia img{width:170px;height:270px;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #A44C3D}
-.bubble{background:#FFD166;border:4px solid #A44C3D;border-radius:24px;padding:22px;font-weight:900;font-size:1.25rem;line-height:1.35;color:#102A30}
+.guia{display:flex;gap:18px;align-items:center;max-width:1150px;margin:18px auto;padding:0 24px;flex-wrap:wrap}
+.guia img{width:130px;height:205px;flex:0 0 auto;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #A44C3D}
+.bubble{flex:1 1 260px;background:#FFD166;border:4px solid #A44C3D;border-radius:24px;padding:22px;font-weight:900;font-size:1.25rem;line-height:1.35;color:#102A30}
 .muestra{display:none;margin-top:16px;background:#FFF8E8;border:2px dashed #A44C3D;border-radius:16px;padding:16px;line-height:1.5}
 .muestra img{width:100%;border-radius:12px;margin:8px 0}
 .muestra ul{margin:8px 0;padding-left:20px}
@@ -20,12 +20,16 @@ header{background:linear-gradient(135deg,#062F36,#10555D 55%,#006D7A);color:#fff
 <div class="guia"><img src="assets/iria-guia.jpg" alt="Iria, tu docente"><div class="bubble">Hola, soy Iria 👋 Este es tu campus. En cada tarjeta pulsa «Ver muestra» y verás por dentro cómo trabajamos, antes de apuntarte a nada.</div></div>
 <main class="grid">
 
-<section class="card"><h2>🏫 Aula de práctica gratis</h2><p>Google Classroom ya abierta, con material cargado desde el primer día. Código: <strong>omvbzlb2</strong></p>
+<section class="card"><h2>🏫 Aula de práctica gratis</h2><p><strong>Sin entrar en Classroom:</strong> todo el material del aula, aquí mismo, descarga directa.</p>
 <button class="btn" onclick="ver('m-aula')">👀 Ver muestra</button>
-<div class="muestra" id="m-aula"><span class="tag">Dentro del aula verás</span>
-<ul><li>👋 Guía de bienvenida y plan de estudio tipo</li><li>✅ Checklist de arranque por especialidad</li><li>📘 Unidad 01 de PT completa con esquema</li><li>🃏 20 flashcards de repaso</li><li>📝 Primer supuesto guiado paso a paso</li></ul>
-<p><strong>Así se entra:</strong> classroom.google.com con tu cuenta de Google → pulsa + → Unirse a una clase → código <strong>omvbzlb2</strong>. El aula es de la academia (iria@globalnexorus.com); tú entras con tu cuenta, no necesitas ninguna contraseña nuestra.</p>
-<a class="btn btn2" href="https://classroom.google.com" target="_blank" rel="noopener">Entrar al aula gratis</a></div></section>
+<div class="muestra" id="m-aula"><span class="tag">Material del aula, directo</span>
+<ul><li>📘 <a href="assets/129fe4092397.pdf">Unidad 01 de PT + 20 flashcards (PDF)</a></li>
+<li>📝 <a href="assets/5779949fa3da.pdf">Pack Opositor PRO: supuesto guiado y método en 4 pasos (PDF)</a></li>
+<li>🗓️ <a href="assets/0d6decf58451.pdf">Plan Andalucía 2027 · Diciembre a mayo (PDF)</a></li>
+<li>👋 Guía de bienvenida y checklist de arranque: te los manda Iria por WhatsApp con tu especialidad</li></ul>
+<p>Y si prefieres el aula en Google Classroom, también está abierta: código <strong>omvbzlb2</strong> (aula de la academia, iria@globalnexorus.com; entras con tu cuenta de Google).</p>
+<a class="btn btn2" href="assets/129fe4092397.pdf">Descargar Unidad 01 gratis</a>
+<a class="btn" href="https://classroom.google.com" target="_blank" rel="noopener">Entrar al aula en Classroom</a></div></section>
 
 <section class="card"><h2>📚 Cuadernos gratis</h2><p>12 cuadernos completos, 147 páginas, descarga directa sin registro.</p>
 <button class="btn" onclick="ver('m-cuadernos')">👀 Ver muestra</button>
