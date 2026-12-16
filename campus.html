@@ -1,13 +1,67 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Campus Magisterio Formación 360</title>
-<style>body{margin:0;font-family:system-ui,sans-serif;background:#FCFBF8;color:#102A30}header{background:#10555D;color:#fff;padding:28px 20px}h1{margin:0;font-size:clamp(2rem,6vw,3.4rem)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;padding:24px;max-width:1150px;margin:auto}.card{background:#fff;border:3px solid #0AAEBB;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.08)}.card h2{color:#10555D;margin-top:0}.card a{display:inline-block;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;padding:11px 16px;border-radius:999px}.guia{display:flex;gap:18px;align-items:center;max-width:1150px;margin:10px auto;padding:0 24px}.guia img{width:120px;height:190px;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #A44C3D}.bubble{background:#FFD166;border:3px solid #A44C3D;border-radius:20px;padding:16px;font-weight:800}</style></head>
-<body><header><h1>🎓 Campus Magisterio Formación 360</h1><p>PT · Primaria · Infantil · Educación Física</p></header>
-<div class="guia"><img src="assets/iria-guia.jpg" alt="Iria, tu docente"><div class="bubble">Hola, soy Iria 👋 Este es tu campus: entra al aula gratis, descarga tus cuadernos y practica supuestos con casos reales.</div></div>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#FCFBF8;color:#102A30}
+header{background:#10555D;color:#fff;padding:28px 20px}h1{margin:0;font-size:clamp(2rem,6vw,3.4rem)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;padding:24px;max-width:1150px;margin:auto}
+.card{background:#fff;border:3px solid #0AAEBB;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.card h2{color:#10555D;margin-top:0}
+.btn{display:inline-block;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;padding:11px 16px;border-radius:999px;border:none;cursor:pointer;font-size:1rem}
+.btn2{background:#10555D}
+.guia{display:flex;gap:18px;align-items:center;max-width:1150px;margin:10px auto;padding:0 24px}
+.guia img{width:120px;height:190px;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #A44C3D}
+.bubble{background:#FFD166;border:3px solid #A44C3D;border-radius:20px;padding:16px;font-weight:800}
+.muestra{display:none;margin-top:16px;background:#FFF8E8;border:2px dashed #A44C3D;border-radius:16px;padding:16px;line-height:1.5}
+.muestra img{width:100%;border-radius:12px;margin:8px 0}
+.muestra ul{margin:8px 0;padding-left:20px}
+.tag{display:inline-block;background:#0AAEBB;color:#fff;font-weight:900;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+</style></head>
+<body><header><h1>🎓 Campus Magisterio Formación 360</h1><p>PT · Primaria · Infantil · Educación Física · Pulsa «Ver muestra» en cada zona y entra a mirar</p></header>
+<div class="guia"><img src="assets/iria-guia.jpg" alt="Iria, tu docente"><div class="bubble">Hola, soy Iria 👋 Este es tu campus. En cada tarjeta pulsa «Ver muestra» y verás por dentro cómo trabajamos, antes de apuntarte a nada.</div></div>
 <main class="grid">
-<section class="card"><h2>🏫 Aula de práctica gratis</h2><p>Google Classroom con bienvenida, plan de estudio, Unidad 01 de PT, flashcards y supuesto guiado. Código: <strong>omvbzlb2</strong></p><a href="https://classroom.google.com" target="_blank" rel="noopener">Entrar al aula</a></section>
-<section class="card"><h2>📚 Cuadernos gratis</h2><p>12 cuadernos completos, 147 páginas: plan Andalucía 2027, neurodivergencia, DUA, IA práctica y más.</p><a href="index.html">Ver descargas</a></section>
-<section class="card"><h2>📝 Supuestos prácticos</h2><p>Casos reales corregidos y comentados: barrera, ajuste y evidencia.</p><a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20practicar%20supuestos" target="_blank" rel="noopener">Practicar con Iria</a></section>
-<section class="card"><h2>🎤 Programación y defensa</h2><p>Tu programación construida contigo y defensa oral ensayada para el tribunal.</p><a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20preparar%20mi%20programaci%C3%B3n" target="_blank" rel="noopener">Preparar la mía</a></section>
-<section class="card"><h2>📣 Convocatorias</h2><p>Andalucía 2027 anunciada, aún sin BOJA. Castilla y León hasta el 17 de diciembre.</p><a href="index.html">Ver avisos</a></section>
-<section class="card"><h2>💬 Habla con Iria</h2><p>Dime tu especialidad y tu comunidad y te digo por dónde empezar gratis.</p><a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20empezar%20gratis" target="_blank" rel="noopener">WhatsApp</a></section>
-</main></body></html>
+
+<section class="card"><h2>🏫 Aula de práctica gratis</h2><p>Google Classroom ya abierta, con material cargado desde el primer día. Código: <strong>omvbzlb2</strong></p>
+<button class="btn" onclick="ver('m-aula')">👀 Ver muestra</button>
+<div class="muestra" id="m-aula"><span class="tag">Dentro del aula verás</span>
+<ul><li>👋 Guía de bienvenida y plan de estudio tipo</li><li>✅ Checklist de arranque por especialidad</li><li>📘 Unidad 01 de PT completa con esquema</li><li>🃏 20 flashcards de repaso</li><li>📝 Primer supuesto guiado paso a paso</li></ul>
+<p><strong>Así se entra:</strong> classroom.google.com → pulsa + → Unirse a una clase → código <strong>omvbzlb2</strong></p>
+<a class="btn btn2" href="https://classroom.google.com" target="_blank" rel="noopener">Entrar al aula gratis</a></div></section>
+
+<section class="card"><h2>📚 Cuadernos gratis</h2><p>12 cuadernos completos, 147 páginas, descarga directa sin registro.</p>
+<button class="btn" onclick="ver('m-cuadernos')">👀 Ver muestra</button>
+<div class="muestra" id="m-cuadernos"><span class="tag">Muestra real</span>
+<img src="assets/plan-andalucia-2027-cover.jpg" alt="Portada Plan Andalucía 2027">
+<p><strong>Plan Andalucía 2027 · Diciembre a mayo</strong> (16 páginas): mapa de los 6 meses, meta por mes, checklist marcable y versión mínima de 25 minutos.</p>
+<ul><li>Neurodivergencia en el Aula Ordinaria</li><li>Banco de Apoyos Inclusivos · 64 apoyos</li><li>Kit IA PRO · 40 prompts</li><li>Guía DUA + Situaciones de aprendizaje</li></ul>
+<a class="btn btn2" href="index.html">Descargarlos gratis</a></div></section>
+
+<section class="card"><h2>📝 Supuestos prácticos</h2><p>Casos reales corregidos y comentados contigo, no respuestas de plantilla.</p>
+<button class="btn" onclick="ver('m-supuestos')">👀 Ver muestra</button>
+<div class="muestra" id="m-supuestos"><span class="tag">Ejemplo de caso</span>
+<p><strong>Caso:</strong> alumna de 3.º con TDAH que abandona las tareas largas y entra en conflicto en los cambios de actividad.</p>
+<ul><li><strong>Barrera:</strong> consigna oral larga y espera sin estructura</li><li><strong>Ajuste:</strong> tarea troceada, consigna escrita y anticipación visual del cambio</li><li><strong>Evidencia:</strong> registro de tiempo en tarea antes y después</li></ul>
+<p>Así corregimos cada supuesto: qué mirar primero, cómo fundamentar y cómo cerrar para que el tribunal lo valore.</p>
+<a class="btn btn2" href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20practicar%20supuestos" target="_blank" rel="noopener">Practicar con Iria</a></div></section>
+
+<section class="card"><h2>🎤 Programación y defensa</h2><p>Tu programación construida contigo y defensa oral ensayada.</p>
+<button class="btn" onclick="ver('m-programacion')">👀 Ver muestra</button>
+<div class="muestra" id="m-programacion"><span class="tag">Así queda tu programación</span>
+<ul><li>🎯 Contexto y grupo real, no genérico</li><li>🧩 Situaciones de aprendizaje con DUA desde el diseño</li><li>📊 Evaluación con rúbricas que el tribunal entiende</li><li>🎤 Guion de defensa con tiempos y preguntas probables</li><li>🔁 Ensayos de exposición hasta que suene a ti</li></ul>
+<a class="btn btn2" href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20preparar%20mi%20programaci%C3%B3n" target="_blank" rel="noopener">Preparar la mía</a></div></section>
+
+<section class="card"><h2>📣 Convocatorias</h2><p>Vigilancia nacional de convocatorias, bolsas y plazos, con avisos separados por trámite.</p>
+<button class="btn" onclick="ver('m-convocatorias')">👀 Ver muestra</button>
+<div class="muestra" id="m-convocatorias"><span class="tag">Ahora mismo</span>
+<ul><li><strong>Andalucía 2027:</strong> 8 especialidades anunciadas, 806 plazas aprobadas, convocatoria aún sin publicar en BOJA</li><li><strong>Castilla y León:</strong> 758 plazas, solicitudes hasta el 17 de diciembre a las 23:59</li><li><strong>SIPRI Andalucía:</strong> volver a activo hasta el 22 de diciembre</li></ul>
+<a class="btn btn2" href="index.html">Ver avisos en la web</a></div></section>
+
+<section class="card"><h2>💬 Habla con Iria</h2><p>Dime tu especialidad y tu comunidad y te digo por dónde empezar gratis.</p>
+<button class="btn" onclick="ver('m-iria')">👀 Ver muestra</button>
+<div class="muestra" id="m-iria"><span class="tag">Tu primer mensaje</span>
+<p>«Hola Iria, soy de PT, me presento en Andalucía 2027 y quiero empezar gratis».</p>
+<p>Te respondo yo, no un robot: vemos tu punto de partida y te dejo el plan de arranque.</p>
+<a class="btn btn2" href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20empezar%20gratis" target="_blank" rel="noopener">Escribir a Iria</a></div></section>
+
+</main>
+<script>function ver(id){var e=document.getElementById(id);e.style.display=(e.style.display==='block')?'none':'block';if(e.style.display==='block'){e.scrollIntoView({behavior:'smooth',block:'nearest'});}}</script>
+</body></html>
