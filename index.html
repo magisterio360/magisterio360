@@ -2423,7 +2423,7 @@
 <a href="campus.html" style="border:2px solid #A44C3D;background:#FFD166;border-radius:999px;padding:8px 12px;font-weight:900;color:#102A30;text-decoration:none">🎓 Entrar al campus</a>
 </div>
 <p id="iria-respuesta" style="margin:12px 0 0;line-height:1.45"></p>
-<div style="display:flex;gap:8px;margin-top:12px"><input id="iria-pregunta" placeholder="Pregúntame: campus, gratis, precios…" style="flex:1;min-width:0;border:2px solid #10555D;border-radius:999px;padding:10px 14px;font-size:16px"><button onclick="iriaPregunta()" style="background:#10555D;color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:900;cursor:pointer">Enviar</button></div>
+<div style="display:flex;gap:8px;margin-top:12px"><input id="iria-pregunta" placeholder="Pregúntame lo que quieras…" onkeydown="if(event.key==='Enter')iriaPregunta()" style="flex:1;border:2px solid #10555D;border-radius:999px;padding:10px 14px;font-size:16px"><button onclick="iriaPregunta()" style="background:#10555D;color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:900;cursor:pointer">Enviar</button></div>
 <a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20empezar%20gratis" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:10px 16px">Hablar con Iria por WhatsApp</a>
 </div>
 <button onclick="document.getElementById('iria-panel').hidden=!document.getElementById('iria-panel').hidden" aria-label="Hola, soy Iria, empieza aquí" style="display:flex;align-items:flex-end;gap:8px;background:none;border:none;cursor:pointer;padding:0">
@@ -2448,7 +2448,10 @@ else if(q.includes('pt')){iriaResp('PT');}
 else if(q.includes('primaria')){iriaResp('Primaria');}
 else if(q.includes('infantil')){iriaResp('Infantil');}
 else if(q.includes('física')||q.includes('fisica')){iriaResp('Educación Física');}
-else{r.textContent='Te leo. Prueba con campus, gratis, convocatorias o tu especialidad, y si prefieres, háblame por WhatsApp y te respondo yo.';}}
+else if(q.includes('supuesto')){r.textContent='Los supuestos los trabajamos con casos reales: barrera, ajuste y evidencia, corregidos y comentados conmigo.';}
+else if(q.includes('programación')||q.includes('programacion')||q.includes('defensa')){r.textContent='Tu programación la construimos contigo y la defensa oral la ensayamos hasta que suene a ti.';}
+else if(q.includes('hola')){r.textContent='¡Hola! Soy Iria. Dime tu especialidad y te digo por dónde empezar gratis.';}
+else{r.textContent='Te leo. Puedo responderte sobre campus, gratis, convocatorias, supuestos, programación o tu especialidad. Y si quieres, háblame por WhatsApp y te respondo yo en persona.';}}
 </script>
 </body>
 </html>
