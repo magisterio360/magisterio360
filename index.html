@@ -2423,6 +2423,7 @@
 <a href="campus.html" style="border:2px solid #A44C3D;background:#FFD166;border-radius:999px;padding:8px 12px;font-weight:900;color:#102A30;text-decoration:none">🎓 Entrar al campus</a>
 </div>
 <p id="iria-respuesta" style="margin:12px 0 0;line-height:1.45"></p>
+<div style="display:flex;gap:8px;margin-top:12px"><input id="iria-pregunta" placeholder="Pregúntame: campus, gratis, precios…" style="flex:1;border:2px solid #10555D;border-radius:999px;padding:10px 14px;font-size:16px"><button onclick="iriaPregunta()" style="background:#10555D;color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:900;cursor:pointer">Enviar</button></div>
 <a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20empezar%20gratis" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:10px 16px">Hablar con Iria por WhatsApp</a>
 </div>
 <button onclick="document.getElementById('iria-panel').hidden=!document.getElementById('iria-panel').hidden" aria-label="Hola, soy Iria, empieza aquí" style="display:flex;align-items:flex-end;gap:8px;background:none;border:none;cursor:pointer;padding:0">
@@ -2438,6 +2439,16 @@ else if(x==='convocatorias'){r.textContent='Andalucía 2027: 8 especialidades an
 else if(x==='profes'){r.textContent='También formamos a profes en activo y centros: neurodivergencia, inclusión y DUA, aula emocional, metodologías activas e IA práctica.';}
 else if(x==='precios'){r.textContent='Empieza gratis con el aula y los 12 cuadernos. Para tu nivel y precio fundador, habla conmigo por WhatsApp y te lo explico según tu especialidad.';}
 else{r.textContent='Perfecto, '+x+'. Te preparo el plan gratis para tu especialidad: pulsa Hablar con Iria y dime tu comunidad.';}}
+function iriaPregunta(){var q=document.getElementById('iria-pregunta').value.toLowerCase();var r=document.getElementById('iria-respuesta');
+if(q.includes('campus')){r.innerHTML='Tu campus virtual está aquí: <a href="campus.html"><strong>magisterio360.com/campus</strong></a>, con cursos, clase virtual y descargas.';}
+else if(q.includes('gratis')||q.includes('cuaderno')){iriaResp('gratis');}
+else if(q.includes('precio')||q.includes('cuesta')){iriaResp('precios');}
+else if(q.includes('convocatoria')||q.includes('plaza')||q.includes('boja')){iriaResp('convocatorias');}
+else if(q.includes('pt')){iriaResp('PT');}
+else if(q.includes('primaria')){iriaResp('Primaria');}
+else if(q.includes('infantil')){iriaResp('Infantil');}
+else if(q.includes('física')||q.includes('fisica')){iriaResp('Educación Física');}
+else{r.textContent='Te leo. Prueba con campus, gratis, convocatorias o tu especialidad, y si prefieres, háblame por WhatsApp y te respondo yo.';}}
 </script>
 </body>
 </html>
