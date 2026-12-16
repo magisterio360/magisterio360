@@ -1,27 +1,27 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Campus virtual · Magisterio Formación 360</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#EEF4F4;color:#102A30}
-.top{background:#062F36;color:#fff;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(180deg,#EAF3F3,#FCFBF8);color:#102A30}
+.top{background:linear-gradient(90deg,#062F36,#10555D);box-shadow:0 8px 28px rgba(6,47,54,.35);position:sticky;top:0;z-index:50;color:#fff;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 .top b{font-size:1.35rem}.top span{color:#FFD166;font-weight:900}
 .layout{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 70px)}
-.side{background:#10555D;color:#fff;padding:22px 16px}
+.side{background:linear-gradient(180deg,#10555D,#062F36);position:sticky;top:70px;height:calc(100vh - 70px);color:#fff;padding:22px 16px}
 .side img{width:92px;height:145px;object-fit:cover;object-position:top;border-radius:18px;border:3px solid #FFD166;display:block;margin-bottom:12px}
 .side a{display:block;color:#fff;text-decoration:none;font-weight:800;padding:11px 12px;border-radius:12px;margin:4px 0}
 .side a:hover,.side a.act{background:#FFD166;color:#102A30}
 main{padding:24px;max-width:1180px;width:100%;margin:auto}
-.hero{background:linear-gradient(135deg,#10555D,#006D7A);color:#fff;border-radius:26px;padding:28px;border-bottom:10px solid #A44C3D}
+.hero{background:radial-gradient(circle at 85% 15%,#0AAEBB 0,transparent 34%),linear-gradient(135deg,#062F36,#10555D 55%,#006D7A);box-shadow:0 22px 48px rgba(6,47,54,.35);color:#fff;border-radius:26px;padding:28px;border-bottom:10px solid #A44C3D}
 .hero h1{margin:0;font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;text-transform:uppercase}
 .hero p{color:#FFD166;font-weight:900;font-size:1.15rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:20px}
-.curso{background:#fff;border-radius:22px;overflow:hidden;border:3px solid #10555D;box-shadow:0 12px 28px rgba(6,47,54,.15)}
+.curso{background:#fff;border-radius:24px;overflow:hidden;border:none;box-shadow:0 18px 40px rgba(6,47,54,.20);transition:transform .18s ease}.curso:hover{transform:translateY(-5px)}
 .curso .cab{padding:20px;color:#fff;font-weight:900;font-size:1.35rem;min-height:105px}
 .curso .cuerpo{padding:18px;line-height:1.5}
 .barra{background:#E3ECEC;border-radius:999px;height:14px;overflow:hidden;margin:10px 0}
 .barra i{display:block;height:100%;background:#0AAEBB}
 .btn{display:inline-block;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;padding:11px 16px;border-radius:999px;border:none;cursor:pointer}
 .btn2{background:#10555D}
-.panel{background:#fff;border-radius:22px;border:3px solid #0AAEBB;padding:22px;margin-top:20px}
+.panel{background:#fff;border-radius:24px;border:none;box-shadow:0 16px 38px rgba(6,47,54,.16);padding:26px;margin-top:22px}
 .muestra{display:none;margin-top:14px;background:#FFF8E8;border:2px dashed #A44C3D;border-radius:16px;padding:16px;line-height:1.55}
 .tag{display:inline-block;background:#0AAEBB;color:#fff;font-weight:900;border-radius:999px;padding:4px 12px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.side{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.side img{width:58px;height:88px}}
@@ -31,7 +31,7 @@ main{padding:24px;max-width:1180px;width:100%;margin:auto}
 <nav class="side"><img src="assets/iria-guia.jpg" alt="Iria, tu docente"><strong>Hola, soy Iria 👋</strong>
 <a class="act" href="#inicio">🏠 Inicio</a><a href="#cursos">📚 Mis cursos</a><a href="#aula">🏫 Aula de prueba PT</a><a href="#clase">🎬 Clase virtual</a><a href="#academia">🎓 La academia</a><a href="#cuadernos">📥 Cuadernos gratis</a><a href="#convocatorias">📣 Convocatorias</a><a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20entrar%20en%20el%20campus" target="_blank" rel="noopener">💬 Hablar con Iria</a></nav>
 <main id="inicio">
-<section class="hero"><h1>Tu campus virtual</h1><p>Entra, elige tu curso y sigue tu progreso. Sin registrarte en ningún sitio externo.</p></section>
+<section class="hero"><h1>Tu campus virtual</h1><p>Entra, elige tu curso y sigue tu progreso. Sin registrarte en ningún sitio externo.</p><div style='display:flex;gap:12px;flex-wrap:wrap;margin-top:18px'><span style='background:#FFD166;color:#102A30;font-weight:900;border-radius:999px;padding:10px 16px'>12 cuadernos gratis</span><span style='background:#fff;color:#10555D;font-weight:900;border-radius:999px;padding:10px 16px'>147 páginas</span><span style='background:#A44C3D;color:#fff;font-weight:900;border-radius:999px;padding:10px 16px'>4 especialidades</span><span style='background:#0AAEBB;color:#fff;font-weight:900;border-radius:999px;padding:10px 16px'>Clase virtual abierta</span></div></section>
 
 <h2 id="cursos">📚 Mis cursos</h2>
 <div class="grid">
@@ -50,8 +50,7 @@ main{padding:24px;max-width:1180px;width:100%;margin:auto}
 
 <section class="panel" id="clase"><span class="tag">Clase virtual · Ejemplo</span>
 <h2>🎬 Clase 1 · TDAH y dislexia: acceder al texto</h2>
-<div style="background:#062F36;color:#fff;border-radius:18px;padding:34px 22px;text-align:center">
-<div style="font-size:4rem">▶️</div><strong style="font-size:1.4rem">Vídeo de la clase con Iria</strong>
+<video controls playsinline preload="metadata" poster="assets/iria-guia.jpg" style="width:100%;max-height:560px;background:#062F36;border-radius:18px"><source src="assets/clase-virtual-iria.mp4" type="video/mp4">Tu navegador no puede reproducir el vídeo.</video><p style="font-weight:800">▶️ Pulsa play: clase con Iria, con sonido. Cuando grabes la Clase 1 completa, la cambiamos por esta.</p><strong style="font-size:1.4rem">Vídeo de la clase con Iria</strong>
 <p style="color:#FFD166;font-weight:800">12 minutos · con subtítulos y transcripción</p></div>
 <h3>En esta clase</h3><ol>
 <li>Por qué Inés se pierde: cuatro instrucciones y una página densa</li>
