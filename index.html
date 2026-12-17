@@ -2408,22 +2408,22 @@
       })();
     </script>
   <div id="iria-guia" style="position:fixed;right:14px;bottom:14px;z-index:999;font-family:inherit">
-<div id="iria-panel" hidden style="background:#FFF8E8;color:#102A30;border:4px solid #A44C3D;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px;width:min(320px,86vw);margin-bottom:10px">
+<div id="iria-panel" hidden style="background:#FFF8E8;color:#102A30;border:4px solid #A44C3D;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px;width:min(340px,92vw);max-height:calc(100vh - 190px);overflow-y:auto;margin-bottom:10px;box-sizing:border-box">
 <p style="margin:0 0 10px;font-weight:900;color:#10555D">Hola, soy Iria 👋 ¿De qué especialidad eres?</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px">
-<button onclick="iriaResp('PT')" style="border:2px solid #0AAEBB;background:#eefafa;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">PT</button>
-<button onclick="iriaResp('Primaria')" style="border:2px solid #0AAEBB;background:#eefafa;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Primaria</button>
-<button onclick="iriaResp('Infantil')" style="border:2px solid #0AAEBB;background:#eefafa;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Infantil</button>
-<button onclick="iriaResp('Educación Física')" style="border:2px solid #0AAEBB;background:#eefafa;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Educación Física</button>
-<button onclick="iriaResp('gratis')" style="border:2px solid #A44C3D;background:#fff3ef;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Empezar gratis</button>
-<button onclick="iriaResp('hacemos')" style="border:2px solid #A44C3D;background:#fff3ef;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer">Qué hacemos</button>
+<button onclick="iriaResp('PT')" style="border:2px solid #0AAEBB;background:#dff6f7;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">PT</button>
+<button onclick="iriaResp('Primaria')" style="border:2px solid #0AAEBB;background:#dff6f7;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">Primaria</button>
+<button onclick="iriaResp('Infantil')" style="border:2px solid #0AAEBB;background:#dff6f7;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">Infantil</button>
+<button onclick="iriaResp('Educación Física')" style="border:2px solid #0AAEBB;background:#dff6f7;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">Educación Física</button>
+<button onclick="iriaResp('gratis')" style="border:2px solid #A44C3D;background:#ffe4da;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">Empezar gratis</button>
+<button onclick="iriaResp('hacemos')" style="border:2px solid #A44C3D;background:#ffe4da;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">Qué hacemos</button>
 <button onclick="iriaResp('convocatorias')" style="border:2px solid #10555D;background:#e8f4f4;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer;color:#102A30">Convocatorias</button>
 <button onclick="iriaResp('profes')" style="border:2px solid #10555D;background:#e8f4f4;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer;color:#102A30">Profes y centros</button>
 <button onclick="iriaResp('precios')" style="border:2px solid #10555D;background:#e8f4f4;border-radius:999px;padding:8px 12px;font-weight:800;cursor:pointer;color:#102A30">Precios</button>
 <a href="campus.html" style="border:2px solid #A44C3D;background:#FFD166;border-radius:999px;padding:8px 12px;font-weight:900;color:#102A30;text-decoration:none">🎓 Entrar al campus</a>
 </div>
 <p id="iria-respuesta" style="margin:12px 0 0;line-height:1.45"></p>
-<div style="display:flex;gap:8px;margin-top:12px"><input id="iria-pregunta" placeholder="Pregúntame lo que quieras…" onkeydown="if(event.key==='Enter')iriaPregunta()" style="flex:1;min-width:0;border:2px solid #10555D;border-radius:999px;padding:10px 14px;font-size:16px"><button onclick="iriaPregunta()" style="background:#10555D;color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:900;cursor:pointer">Enviar</button></div>
+<div style="display:flex;gap:8px;margin-top:12px"><input id="iria-pregunta" placeholder="Pregúntame lo que quieras…" onkeydown="if(event.key==='Enter')iriaPregunta()" style="flex:1;border:2px solid #10555D;border-radius:999px;padding:10px 14px;font-size:16px;color:#102A30;background:#fff;min-width:0"><button onclick="iriaPregunta()" style="background:#10555D;color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:900;cursor:pointer">Enviar</button></div>
 <a href="https://wa.me/34603511025?text=Hola%20Iria%2C%20quiero%20empezar%20gratis" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;background:#A44C3D;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:10px 16px">Hablar con Iria por WhatsApp</a>
 </div>
 <button onclick="document.getElementById('iria-panel').hidden=!document.getElementById('iria-panel').hidden" aria-label="Hola, soy Iria, empieza aquí" style="display:flex;align-items:flex-end;gap:8px;background:none;border:none;cursor:pointer;padding:0">
