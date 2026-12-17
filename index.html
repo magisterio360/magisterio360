@@ -2408,7 +2408,7 @@
       })();
     </script>
   <div id="iria-guia" style="position:fixed;right:14px;bottom:14px;z-index:999;font-family:inherit">
-<div id="iria-panel" hidden style="background:#FFF8E8;color:#102A30;border:4px solid #A44C3D;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px;width:min(340px,92vw);max-height:calc(100vh - 190px);overflow-y:auto;margin-bottom:10px;box-sizing:border-box">
+<div id="iria-panel" hidden style="background:#FFF8E8;color:#102A30;border:4px solid #A44C3D;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px;width:min(300px,88vw);max-height:calc(100vh - 230px);overflow-y:auto;margin-bottom:10px;box-sizing:border-box">
 <p style="margin:0 0 10px;font-weight:900;color:#10555D">Hola, soy Iria 👋 ¿De qué especialidad eres?</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px">
 <button onclick="iriaResp('PT')" style="border:2px solid #0AAEBB;background:#dff6f7;color:#102A30;border-radius:999px;padding:8px 12px;font-weight:900;cursor:pointer">PT</button>
@@ -2428,7 +2428,7 @@
 </div>
 <button onclick="document.getElementById('iria-panel').hidden=!document.getElementById('iria-panel').hidden" aria-label="Hola, soy Iria, empieza aquí" style="display:flex;align-items:flex-end;gap:8px;background:none;border:none;cursor:pointer;padding:0">
 <span style="background:#FFD166;color:#102A30;font-weight:900;border:4px solid #A44C3D;font-size:18px;border-radius:18px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25)">Hola, soy Iria 👋<br>Empieza aquí</span>
-<img src="assets/iria-guia.jpg" alt="Iria, tu docente en Magisterio Formación 360" style="width:92px;height:150px;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.3)">
+<img src="assets/iria-guia.jpg" alt="Iria, tu docente en Magisterio Formación 360" style="width:72px;height:118px;object-fit:cover;object-position:top;border-radius:24px;border:3px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.3)">
 </button>
 </div>
 <script>
@@ -2440,7 +2440,8 @@ else if(x==='profes'){r.textContent='También formamos a profes en activo y cent
 else if(x==='precios'){r.textContent='Empieza gratis con el aula y los 12 cuadernos. Para tu nivel y precio fundador, habla conmigo por WhatsApp y te lo explico según tu especialidad.';}
 else{r.textContent='Perfecto, '+x+'. Te preparo el plan gratis para tu especialidad: pulsa Hablar con Iria y dime tu comunidad.';}}
 function iriaPregunta(){var q=document.getElementById('iria-pregunta').value.toLowerCase();var r=document.getElementById('iria-respuesta');
-if(q.includes('campus')){r.innerHTML='Tu campus virtual está aquí: <a href="campus.html"><strong>magisterio360.com/campus</strong></a>, con cursos, clase virtual y descargas.';}
+if(q.includes('funciona')||q.includes('cómo')||q.includes('como')){r.textContent='Funciona así: entras gratis al campus, eliges tu especialidad, haces la clase de muestra y descargas los 12 cuadernos. Si quieres preparación completa, me hablas por WhatsApp y te armo el plan.';}
+else if(q.includes('campus')){r.innerHTML='Tu campus virtual está aquí: <a href="campus.html"><strong>magisterio360.com/campus</strong></a>, con cursos, clase virtual y descargas.';}
 else if(q.includes('gratis')||q.includes('cuaderno')){iriaResp('gratis');}
 else if(q.includes('precio')||q.includes('cuesta')){iriaResp('precios');}
 else if(q.includes('convocatoria')||q.includes('plaza')||q.includes('boja')){iriaResp('convocatorias');}
