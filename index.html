@@ -527,7 +527,7 @@ footer .fine{margin-top:40px;border-top:1px solid rgba(255,255,255,.2);padding-t
       <a class="nav-opt" href="#emocional">Aula emocional</a>
       <a href="#convocatorias">Convocatorias</a>
       <a class="nav-opt" href="#profes">Profes</a>
-      <a class="nav-class" href="campus.html">Entrar al campus</a>
+      <a class="nav-class" href="https://muse.ai/s/campus-magisterio-360-xexv6xx5xhxqxrxtxbg/urorBxtTVvgmpoBg7xI3wVjbYZz3DdqPyZYt3UodnuE">Entrar al campus</a>
       <a class="nav-cta" href="https://wa.me/34603511025?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20preparaci%C3%B3n%20de%20oposiciones%20de%20Magisterio" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
   </div>
@@ -544,7 +544,7 @@ footer .fine{margin-top:40px;border-top:1px solid rgba(255,255,255,.2);padding-t
         <p class="sub"><strong>Magisterio Formación 360</strong> es la línea de Global Nexorus que te acompaña desde la preparación de las oposiciones de Magisterio —<strong>PT, Primaria, Infantil y Educación Física</strong>— hasta tu primer año como docente. Con una mirada de profe de verdad: <strong>primero las emociones y la inclusión</strong>, y sobre eso, el temario, los supuestos y la programación. Todo desde la neurodivergencia: barrera → ajuste → evidencia, con Iria corrigiendo tu trabajo de verdad <strong>y un equipo detrás</strong> para que consigas la plaza.</p>
         <div class="ctas">
           <a class="btn btn-wa" href="#quiero">Hablar de mi preparación</a>
-          <a class="btn btn-class" href="#campus">Entrar directo al campus</a>
+          <a class="btn btn-class" href="https://muse.ai/s/campus-magisterio-360-xexv6xx5xhxqxrxtxbg/urorBxtTVvgmpoBg7xI3wVjbYZz3DdqPyZYt3UodnuE">Entrar directo al campus</a>
           <a class="btn btn-terra" href="#gratis">↓ Descargar los packs gratis</a>
           <a class="btn btn-ghost" href="#paquetes">Ver paquetes, claros</a>
         </div>
@@ -1057,7 +1057,7 @@ footer .fine{margin-top:40px;border-top:1px solid rgba(255,255,255,.2);padding-t
           <b>Continúa donde lo dejaste</b>
           <p>Unidad 01 PT · TDAH y dislexia en Primaria. Hoy: tarjetas y caso corto, 30 minutos.</p>
           <div class="bar" role="img" aria-label="Progreso de ejemplo en la unidad"><i></i></div>
-          <p style="margin-top:10px"><a href="#quiero" data-interest="Acceso al aula de práctica gratuita" style="font-weight:800">Entrar a mi clase de hoy →</a></p>
+          <p style="margin-top:10px"><a href="https://muse.ai/s/campus-magisterio-360-xexv6xx5xhxqxrxtxbg/urorBxtTVvgmpoBg7xI3wVjbYZz3DdqPyZYt3UodnuE" style="font-weight:800">Entrar a mi clase de hoy →</a></p>
         </div>
         <div class="tiles">
           <div class="tile">Mi calendario<span>Semana tipo y entregas</span></div>
@@ -1588,7 +1588,7 @@ function addMsg(text,who,goId,goLabel){
   d.textContent=text;
   if(goId){
     var b=document.createElement("button");b.type="button";b.className="go";b.textContent=goLabel;
-    b.addEventListener("click",function(){closeChat();goTo(goId)});
+    b.addEventListener("click",function(){closeChat();if(goId.indexOf("http")===0){window.location.href=goId}else{goTo(goId)}});
     d.appendChild(document.createElement("br"));d.appendChild(b);
   }
   log.appendChild(d);log.scrollTop=log.scrollHeight;
@@ -1612,7 +1612,7 @@ function answer(q){
   if(has("convocatoria","boja","andalucia","plaza","sipri","vasco","castilla","cataluna","fecha","plazo"))
     return["Foto de hoy, 18 de diciembre: Andalucía 2027 con 806 plazas anunciadas y aún sin BOJA; País Vasco y SIPRI vencen el 22; Castilla y León cerró el 17 con 758 plazas. Todo con fechas y fuente en la página.","convocatorias","Ver convocatorias hoy"];
   if(has("campus","aula","entrar","clase","foro","biblioteca"))
-    return["El campus te dice qué hacer hoy nada más entrar: panel, calendario, foro por especialidad, blog y biblioteca. Y el aula de práctica con la Unidad 01 de PT es gratuita: pide acceso y pruebas.","campus","Ver el campus"];
+    return["El campus te dice qué hacer hoy nada más entrar: panel, calendario, foro por especialidad, blog y biblioteca. Y el aula de práctica con la Unidad 01 de PT es gratuita: entra y pruebas.","https://muse.ai/s/campus-magisterio-360-xexv6xx5xhxqxrxtxbg/urorBxtTVvgmpoBg7xI3wVjbYZz3DdqPyZYt3UodnuE","Entrar al campus"];
   if(has("supuesto","correccion","corregir"))
     return["Los supuestos se trabajan con casos reales y los corrijo yo, con rúbrica barrera → ajuste → evidencia y segunda lectura. Puedes contratar solo la corrección o dentro de la preparación completa.","paquetes","Ver corrección de supuesto"];
   if(has("programacion","defensa","tribunal","simulacro"))
