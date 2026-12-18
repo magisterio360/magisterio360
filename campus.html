@@ -1,54 +1,113 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Campus virtual · Magisterio Formación 360</title><meta name="description" content="Campus virtual de Magisterio Formación 360: cursos PT, Primaria, Infantil y Educación Física, clase virtual, foro, blog y chat con Iria."><link rel="canonical" href="https://magisterio360.com/campus">
-<style>*{box-sizing:border-box}html,body{overflow-x:hidden}body{margin:0;font-family:system-ui,sans-serif;background:#F2F5F5;color:#102A30}
-.top{background:#062F36;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.top b{font-size:1.2rem}.top span{color:#FFD166;font-weight:800}
-.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1280px;margin:auto}
-.side{background:#fff;padding:18px;border-right:1px solid #DCE6E6}.side img{width:76px;height:118px;object-fit:cover;object-position:top;border-radius:14px}
-.side a{display:block;color:#10555D;text-decoration:none;font-weight:800;padding:10px;border-radius:10px}.side a:hover,.side a.act{background:#E6F4F4}
-main{padding:20px;min-width:0}.card{background:#fff;border:1px solid #DCE6E6;border-radius:16px;padding:20px;margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.barra{background:#E3ECEC;border-radius:999px;height:12px}.barra i{display:block;height:100%;background:#0AAEBB;border-radius:999px}
-.btn{display:inline-block;background:#10555D;color:#fff;font-weight:900;text-decoration:none;padding:10px 16px;border-radius:10px;border:none;cursor:pointer}
-.btn2{background:#A44C3D}details{border:1px solid #DCE6E6;border-radius:12px;padding:12px 14px;margin:10px 0}summary{font-weight:900;cursor:pointer;color:#10555D}
-video{width:100%;max-height:480px;background:#062F36;border-radius:14px}
-@media(max-width:760px){.wrap{grid-template-columns:1fr}.side a{display:inline-block}main{padding:14px}}
-.card{animation:sube .45s ease both;box-shadow:0 10px 30px rgba(6,47,54,.10)}@keyframes sube{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.btn{transition:.15s}.btn:hover{transform:translateY(-2px)}h1{font-size:2.4rem;color:#10555D}
-body{background:linear-gradient(135deg,#EAF6F6,#FFF8E8)}.top{background:linear-gradient(90deg,#062F36,#0AAEBB)}
-.card{border:none;border-radius:24px;box-shadow:0 18px 44px rgba(6,47,54,.16)}
-.side{background:rgba(255,255,255,.9);backdrop-filter:blur(8px)}
-h1{font-size:2.8rem;letter-spacing:-.03em}.btn{border-radius:999px}
+<title>Campus · Magisterio Formación 360</title><meta name="description" content="Campus de Magisterio Formación 360: preparación PT, Primaria, Infantil y Educación Física, clase PT, paquetes, biblioteca gratuita y formación para profes, desde la neurodivergencia.">
+<link rel="canonical" href="https://magisterio360.com/campus">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#F2F7F7;color:#102A30;line-height:1.55}
+a{color:#10555D}.top{background:linear-gradient(90deg,#062F36,#006D7A);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.top b{font-size:1.25rem}.top span{color:#FFD166;font-weight:800}.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1280px;margin:auto}
+.side{background:#fff;padding:18px;border-right:1px solid #DCE6E6}.side img{width:92px;height:92px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid #0AAEBB}
+.side a{display:block;text-decoration:none;font-weight:800;padding:10px;border-radius:10px}.side a:hover{background:#E6F4F4}
+main{padding:20px;min-width:0;padding-bottom:120px}.card{background:#fff;border-radius:22px;padding:22px;margin-bottom:18px;box-shadow:0 14px 36px rgba(6,47,54,.12)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}h1{font-size:clamp(2rem,5vw,3rem);color:#10555D;line-height:1.05;margin:.2em 0}
+h2{color:#10555D}.btn{display:inline-block;background:#10555D;color:#fff!important;font-weight:900;text-decoration:none;padding:11px 18px;border-radius:999px;border:0;cursor:pointer;font-size:1rem}
+.btn.alt{background:#A44C3D}.btn.light{background:#E6F4F4;color:#10555D!important}.chip{display:inline-block;background:#FFF3D6;border:2px solid #FFD166;border-radius:999px;padding:4px 12px;font-weight:800;margin:3px}
+details{border:2px solid #DCE6E6;border-radius:14px;padding:13px 15px;margin:10px 0}summary{font-weight:900;cursor:pointer;color:#10555D}
+video{width:100%;max-height:480px;background:#062F36;border-radius:16px}input,select,textarea{width:100%;padding:12px;border:2px solid #10555D;border-radius:12px;font-size:16px;color:#102A30;background:#fff;margin:5px 0 13px}
+label{font-weight:800}.route{border-radius:22px;padding:24px}.route.dark{background:#10555D;color:#fff}.route.dark a{color:#FFD166;font-weight:900}
+.guide{position:fixed;right:14px;bottom:14px;z-index:50;text-align:right}.guide button{border:0;background:none;cursor:pointer;padding:0}
+.guide img{width:64px;height:64px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid #FFD166;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.panel{display:none;width:min(360px,calc(100vw - 28px));max-height:70vh;overflow:auto;text-align:left;background:#FCFBF8;color:#102A30;border:2px solid #10555D;border-radius:20px;padding:16px;box-shadow:0 18px 44px rgba(0,0,0,.25);margin-bottom:8px}
+.panel.open{display:block}.panel p{background:#E6F4F4;border-radius:14px;padding:10px}.small{font-size:.92rem;color:#38545B}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}.side{border-right:0}.side a{display:inline-block;padding:8px}main{padding:14px;padding-bottom:110px}.guide img{width:56px;height:56px}}
 </style></head><body>
 <header class="top"><b>🎓 Magisterio Formación 360 · Campus</b><span>PT · Primaria · Infantil · Ed. Física</span></header>
-<div class="wrap"><nav class="side"><img src="assets/iria-guia.jpg" alt="Iria"><p><strong>Hola, soy Iria 👋</strong></p>
-<a class="act" href="#inicio">🏠 Panel</a><a href="#cursos">📚 Mis cursos</a><a href="#clase">🎬 Clase virtual</a><a href="#foro">💬 Foro</a><a href="#blog">📰 Blog</a><a href="#chat">💬 Chat</a><a href="#biblioteca">📥 Biblioteca</a><a href="#avisos">📣 Avisos</a><a href="index.html">🌐 Web</a></nav>
-<main id="inicio">
-<section class="card"><h1>Mi campus</h1><p>Continúa donde lo dejaste: <strong>Bienvenida al campus</strong> · progreso 35%</p><div class="barra"><i style="width:35%"></i></div><p><a class="btn" href="#clase">Continuar</a></p></section>
-<div class="grid"><section class="card"><h2>🗓️ Calendario</h2><ul><li>Hoy: bienvenida y clase TDAH</li><li>17 dic 23:59: cierre Castilla y León</li><li>22 dic: SIPRI</li></ul></section>
-<section class="card"><h2>👩‍🏫 Mi tutora</h2><p><strong>Iria Buján Varela</strong></p><a class="btn btn2" href="https://wa.me/34603511025?text=Hola%20Iria" target="_blank" rel="noopener">Escribir</a></section>
-<section class="card"><h2>📈 Progreso</h2><p>PT 35% · Primaria 15% · Infantil 15% · Ed. Física 10%</p></section></div>
-<section class="card" id="cursos"><h2>📚 Mis cursos</h2><div class="grid">
-<div class="card"><h3>🧩 PT</h3><p>TDAH y dislexia</p><a class="btn" href="#clase">Entrar</a></div>
-<div class="card"><h3>✏️ Primaria</h3><p>Temario y supuestos</p><a class="btn" href="assets/0d6decf58451.pdf">Plan gratis</a></div>
-<div class="card"><h3>🌈 Infantil</h3><p>Aula emocional</p><a class="btn" href="assets/bd4ba8146331.pdf">Kit gratis</a></div>
-<div class="card"><h3>🏃 Educación Física</h3><p>Programación</p><a class="btn" href="assets/558b8051a567.pdf">Guía DUA</a></div></div></section>
-<section class="card" id="clase"><h2>🎬 Bienvenida al campus</h2><video controls playsinline poster="assets/iria-guia.jpg"><source src="assets/clase-virtual-iria.mp4" type="video/mp4"></video><p>Vídeo de bienvenida con Iria · 30 segundos</p>
-<h2>🧠 Clase 1: TDAH y dislexia, acceder al texto</h2><video controls playsinline poster="assets/iria-guia.jpg"><source src="assets/clase-tdah-dislexia.mp4" type="video/mp4"></video><p>Clase 1 con Iria · barrera → ajuste → evidencia</p><p><strong>Objetivo:</strong> evaluar comprensión sin que la lectura lo tape todo.</p><ol><li><strong>Barrera:</strong> cuatro instrucciones y página densa.</li><li><strong>Ajuste:</strong> trocear consigna y darla escrita.</li><li><strong>Evidencia:</strong> Inés comprende cuando accede al texto.</li></ol>
-<a class="btn" href="assets/129fe4092397.pdf">⬇ Unidad 01 + flashcards</a></section>
-<section class="card" id="foro"><h2>💬 Foro de opositoras</h2>
-<details><summary>🧩 PT: trocear la consigna</summary><p>Trocear no es simplificar: es ordenar el acceso. Iria.</p><a class="btn" href="https://wa.me/34603511025?text=Foro%20PT" target="_blank" rel="noopener">Responder</a></details>
-<details><summary>✏️ Primaria: supuestos reales</summary><p>Barrera, ajuste y evidencia en cada caso.</p></details>
-<details><summary>🌈 Infantil: aula emocional</summary><p>Nombrar, regular, incluir, reparar.</p></details>
-<details><summary>🏃 Ed. Física: situaciones activas</summary><p>Aprendizaje activo con inclusión.</p></details></section>
-<section class="card" id="blog"><h2>📰 Blog</h2>
-<details><summary>Andalucía 2027: qué sabemos</summary><p>8 especialidades anunciadas, 806 plazas aprobadas, convocatoria aún sin BOJA.</p><a class="btn" href="assets/0d6decf58451.pdf">Plan gratis</a></details>
-<details><summary>TDAH y dislexia</summary><p>Acceder al texto sin bajar el nivel.</p></details>
-<details><summary>Supuestos en 3 pasos</summary><p>Barrera → ajuste → evidencia.</p></details></section>
-<section class="card" id="chat"><h2>💬 Chat con Iria</h2><p id="r">Hola, soy Iria 👋 Pregúntame por PT, foro, blog o gratis.</p>
-<input id="q" placeholder="Escribe…" onkeydown="if(event.key==='Enter')chat()" style="padding:10px;border:2px solid #10555D;border-radius:10px;font-size:16px;color:#102A30"> <button class="btn" onclick="chat()">Enviar</button>
-<script>function chat(){var q=document.getElementById('q').value.toLowerCase(),r=document.getElementById('r');
-r.textContent=q.includes('pt')?'PT: aula de prueba, clase TDAH y Unidad 01.':q.includes('foro')?'El foro está arriba, por especialidad.':q.includes('blog')?'Blog: Andalucía 2027, TDAH y supuestos.':q.includes('gratis')?'Gratis: 12 cuadernos y clase de muestra.':'Te leo: prueba PT, foro, blog o gratis.';}</script></section>
-<section class="card" id="biblioteca"><h2>📥 Biblioteca</h2><p>12 cuadernos gratis · 147 páginas</p><a class="btn" href="index.html">Ver descargas</a></section>
-<section class="card" id="avisos"><h2>📣 Avisos</h2><ul><li>Castilla y León: hoy 23:59</li><li>SIPRI: hasta 22 dic</li><li>Andalucía 2027: sin BOJA aún</li></ul></section>
-</main></div></body></html>
+<div class="wrap"><nav class="side" aria-label="Campus"><img src="assets/iria-guia.jpg" alt="Iria, docente de Magisterio Formación 360"><p><strong>Hola, soy Iria 👋</strong><br><span class="small">Detrás hay un equipo de personas. Delante, un método: para que consigas la plaza.</span></p>
+<a href="#panel">🏠 Panel</a><a href="#preparacion">🎯 Preparación</a><a href="#paquetes">📦 Paquetes</a><a href="#clase">🧩 Clase PT</a><a href="#profe">🍎 Soy profe</a><a href="#biblioteca">📥 Biblioteca</a><a href="#convocatorias">📰 Convocatorias</a><a href="#interes">✉️ Quiero información</a><a href="index.html">🌐 Página principal</a></nav>
+<main>
+<section class="card" id="panel"><span class="chip">¿Qué hago hoy?</span><h1>Tu campus, claro desde el primer día</h1>
+<p>Preparación de oposiciones y formación para profes en activo, todo desde la <strong>neurodivergencia</strong>: TDAH, dislexia, TEA y altas capacidades. Método en cada tema, supuesto y clase: <strong>barrera → ajuste → evidencia</strong>.</p>
+<div class="grid"><div class="route dark"><h2 style="color:#fff">Preparo oposiciones</h2><p>Temario, supuestos corregidos, programación, defensa oral y simulacros en PT, Primaria, Infantil y Educación Física.</p><a href="#clase">Empezar por la clase PT →</a></div>
+<div class="route" style="background:#FFF8E8;border:2px solid #FFD166"><h2>Soy profe y quiero llevarlo a mi aula</h2><p><strong>¿Qué necesitas resolver en tu aula esta semana?</strong> IA práctica, inclusión/DUA, aula emocional, metodologías activas, evaluación y familias.</p><a href="#profe"><strong>Ver recursos para mi aula →</strong></a></div></div></section>
+
+<section class="card" id="preparacion"><h2>🎯 Así es la preparación</h2><ol>
+<li><strong>Plan diciembre–mayo:</strong> qué estudiar cada semana, sin improvisar en junio.</li>
+<li><strong>Temario:</strong> ideas que se pueden defender, no memorizar sin entender.</li>
+<li><strong>Supuestos con casos reales:</strong> barrera, ajuste viable y evidencia.</li>
+<li><strong>Programación:</strong> coherente con tu especialidad y tu aula.</li>
+<li><strong>Defensa oral:</strong> practicar decirlo claro y con criterio.</li>
+<li><strong>Simulacros y corrección:</strong> saber qué suma y qué resta antes del examen.</li></ol>
+<p><a class="btn" href="assets/0d6decf58451.pdf">Descargar el plan gratis</a> <a class="btn light" href="#paquetes">Ver paquetes</a></p></section>
+
+<section class="card" id="paquetes"><h2>📦 Paquetes, clarísimos</h2><p class="small">Sin precios en esta página: te explicamos tu nivel según especialidad y momento. Nada de cifras sorpresa.</p>
+<details open><summary>Empieza gratis</summary><p><strong>Incluye:</strong> 12 cuadernos, plan diciembre–mayo, clase PT de muestra y biblioteca. <strong>Para quién:</strong> quien quiere probar el método. <strong>Tu trabajo:</strong> descargar, hacer la clase y traer una duda concreta.</p><a class="btn light" href="#biblioteca">Ir a la biblioteca</a></details>
+<details><summary>Preparación completa</summary><p><strong>Incluye:</strong> temario guiado, supuestos corregidos, programación, defensa y simulacros. <strong>No incluye:</strong> promesas de plaza. <strong>Semana tipo:</strong> tema, supuesto, corrección y ajuste del plan. <strong>Iria entrega:</strong> criterio, corrección y siguiente paso.</p><a class="btn light" href="#interes">Pedir información</a></details>
+<details><summary>Corrección de supuestos</summary><p><strong>Incluye:</strong> lectura del caso, barrera→ajuste→evidencia y reescritura guiada. <strong>Para quién:</strong> quien ya estudia y necesita subir nota en la práctica.</p><a class="btn light" href="#clase">Ver cómo se piensa un supuesto</a></details>
+<details><summary>Programación y defensa</summary><p><strong>Incluye:</strong> estructura, coherencia normativa, situaciones de aprendizaje inclusivas y ensayo oral. <strong>Tu trabajo:</strong> traer borrador y defenderlo en voz alta.</p><a class="btn light" href="#interes">Pedir información</a></details>
+<details><summary>Profes en activo y centros</summary><p><strong>Incluye:</strong> itinerarios de IA práctica, DUA/inclusión, neurodivergencia, aula emocional, metodologías activas y evaluación. <strong>Para centros:</strong> formación aplicable desde el primer día.</p><a class="btn light" href="#profe">Ver itinerarios</a></details>
+<details><summary>Primer año docente</summary><p><strong>Incluye:</strong> planificación, adaptación de materiales, familias y dudas de aula real cuando ya tienes grupo.</p><a class="btn light" href="assets/414c14068339.pdf">Descargar «Tu primer año sin agobios»</a></details></section>
+
+<section class="card" id="clase"><h2>🧩 Clase PT: TDAH y dislexia, acceder al texto</h2>
+<video controls playsinline preload="metadata" poster="assets/iria-guia.jpg"><source src="assets/clase-virtual-iria.mp4" type="video/mp4"></video>
+<p class="small">Vídeo de bienvenida al campus. La clase de muestra se trabaja también en texto, para leerla y guardarla.</p>
+<p><strong>Objetivo:</strong> evaluar comprensión sin que la lectura lo tape todo.</p><ol>
+<li><strong>Barrera:</strong> cuatro instrucciones a la vez y página densa.</li>
+<li><strong>Ajuste:</strong> trocear la consigna, darla escrita y comprobar el primer paso.</li>
+<li><strong>Evidencia:</strong> el alumnado comprende cuando puede acceder al texto; se recoge qué ajuste funcionó y cuándo revisarlo.</li></ol>
+<p><a class="btn" href="assets/129fe4092397.pdf">⬇ Unidad 01 PT + flashcards</a> <a class="btn light" href="assets/8c04181a05f6.pdf">Neurodivergencia en el aula</a></p></section>
+
+<section class="card" id="profe"><h2>🍎 Soy profe: llevarlo a mi aula esta semana</h2><div class="grid">
+<div><h3>IA práctica con criterio</h3><p>Programar, supuestos, rúbricas y materiales sin perder tu criterio docente.</p><a class="btn light" href="assets/171503d96b87.pdf">Kit IA · 40 prompts</a></div>
+<div><h3>Inclusión y DUA</h3><p>Apoyos concretos para participar, no solo estar en clase.</p><a class="btn light" href="assets/a55bc283a595.pdf">Banco de apoyos inclusivos</a></div>
+<div><h3>Aula emocional</h3><p>Nombrar, regular, incluir y reparar.</p><a class="btn light" href="assets/bd4ba8146331.pdf">Kit de inteligencia emocional</a></div>
+<div><h3>Metodologías activas</h3><p>Actividad con sentido, evaluación visible y ajustes neuroinclusivos.</p><a class="btn light" href="assets/a6c2156ffc10.pdf">Metodologías activas</a></div></div></section>
+
+<section class="card" id="biblioteca"><h2>📥 Biblioteca gratuita</h2><p><strong>12 cuadernos gratis · 147 páginas.</strong> Descarga directa, sin registro.</p><div class="grid">
+<p><a class="btn light" href="assets/0d6decf58451.pdf">Plan Andalucía 2027</a></p><p><a class="btn light" href="assets/129fe4092397.pdf">Unidad 01 PT</a></p>
+<p><a class="btn light" href="assets/5779949fa3da.pdf">Pack Opositor PRO</a></p><p><a class="btn light" href="assets/171503d96b87.pdf">Kit IA PRO</a></p>
+<p><a class="btn light" href="assets/558b8051a567.pdf">Guía DUA</a></p><p><a class="btn light" href="assets/8c04181a05f6.pdf">Neurodivergencia</a></p>
+<p><a class="btn light" href="assets/a55bc283a595.pdf">Apoyos inclusivos</a></p><p><a class="btn light" href="assets/bd4ba8146331.pdf">Inteligencia emocional</a></p>
+<p><a class="btn light" href="assets/ebc8e9e3618c.pdf">Convivencia y mediación</a></p><p><a class="btn light" href="assets/a6c2156ffc10.pdf">Metodologías activas</a></p>
+<p><a class="btn light" href="assets/414c14068339.pdf">Tu primer año</a></p><p><a class="btn light" href="assets/eb9307ba0b90.pdf">Mapa convocatorias</a></p></div></section>
+
+<section class="card" id="convocatorias"><h2>📰 Convocatorias · 18 diciembre 2026</h2><ul>
+<li><strong>Andalucía 2027:</strong> convocatoria de Maestros aún sin publicar en BOJA; 806 plazas y 8 especialidades anunciadas.</li>
+<li><strong>País Vasco:</strong> 1.374 plazas, solicitudes hasta el 22 de diciembre de 2026.</li>
+<li><strong>SIPRI Andalucía:</strong> volver a activo hasta el 22 de diciembre, con efecto el 7 de enero.</li>
+<li><strong>Castilla y León:</strong> plazo cerrado el 17 de diciembre a las 23:59 (758 plazas, 122 de PT).</li></ul>
+<p><a class="btn light" href="index.html#blog">Leer el blog y las noticias</a></p></section>
+
+<section class="card" id="interes"><h2>✉️ Quiero información</h2><p>Déjanos tus datos y te respondemos según tu especialidad. Al enviar se abre tu correo con el mensaje preparado; también queda registrado en esta página para descargar la lista.</p>
+<form id="lead"><label>Nombre<input name="nombre" required autocomplete="name"></label>
+<label>Especialidad<select name="especialidad"><option>PT</option><option>Primaria</option><option>Infantil</option><option>Educación Física</option><option>Profesorado en activo / centro</option></select></label>
+<label>Correo o teléfono<input name="contacto" required autocomplete="email"></label>
+<label>¿Qué quieres?<textarea name="quiero" rows="3" placeholder="Preparación completa, corrección de supuestos, formación para mi centro…"></textarea></label>
+<button class="btn" type="submit">Enviar mi interés</button> <button class="btn light" type="button" id="csv">Descargar lista registrada</button>
+<p id="ok" role="status"></p></form></section>
+</main></div>
+
+<div class="guide"><div class="panel" id="panelIria" aria-live="polite"><strong>Hola, soy Iria 👋</strong>
+<p id="respuesta">Pregúntame por paquetes, supuestos, convocatorias, gratis o formación para profes. Te llevo a algo concreto.</p>
+<input id="pregunta" placeholder="Escribe y pulsa Enter…" aria-label="Pregunta para Iria">
+<button class="btn" id="enviar" type="button">Enviar</button></div>
+<button id="abrir" type="button" aria-label="Hablar con Iria"><img src="assets/iria-guia.jpg" alt="Iria"></button></div>
+<script>
+const panel=document.getElementById('panelIria'),q=document.getElementById('pregunta'),r=document.getElementById('respuesta');
+document.getElementById('abrir').onclick=()=>{panel.classList.toggle('open');if(panel.classList.contains('open'))q.focus()};
+function responder(){const s=q.value.toLowerCase();let txt,href,label;
+if(s.includes('supuesto')){txt='Un supuesto que suma: barrera concreta, ajuste viable hoy y evidencia de que funciona. Mira la clase PT.';href='#clase';label='Ver clase PT'}
+else if(s.includes('convocatoria')||s.includes('plazo')||s.includes('andaluc')){txt='Hoy 18 dic: Andalucía 2027 aún sin BOJA; País Vasco y SIPRI vencen el 22 dic.';href='#convocatorias';label='Ver convocatorias'}
+else if(s.includes('gratis')||s.includes('cuaderno')){txt='Gratis: 12 cuadernos, 147 páginas y el plan diciembre–mayo, descarga directa.';href='#biblioteca';label='Ir a biblioteca'}
+else if(s.includes('precio')||s.includes('cuesta')||s.includes('paquete')){txt='Los paquetes están claros en su sección, sin cifras sorpresa: te explicamos tu nivel según especialidad.';href='#paquetes';label='Ver paquetes'}
+else if(s.includes('profe')||s.includes('centro')||s.includes('aula')){txt='Para profes y centros: IA práctica, DUA, neurodivergencia y aula emocional aplicable esta semana.';href='#profe';label='Ver Soy profe'}
+else if(s.includes('pt')||s.includes('primaria')||s.includes('infantil')||s.includes('física')||s.includes('fisica')){txt='Preparamos PT, Primaria, Infantil y Educación Física con el mismo método neuroinclusivo.';href='#preparacion';label='Ver preparación'}
+else{txt='Te leo. Prueba con paquetes, supuestos, convocatorias, gratis o profes; o déjanos tus datos y te respondemos.';href='#interes';label='Quiero información'}
+r.innerHTML=txt+'<br><a class="btn light" href="'+href+'">'+label+'</a>';q.value='';}
+document.getElementById('enviar').onclick=responder;q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();responder()}});
+const form=document.getElementById('lead');
+function leads(){try{return JSON.parse(localStorage.getItem('magisterio360-leads')||'[]')}catch(e){return[]}}
+form.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(form));d.fecha=new Date().toISOString();const l=leads();l.push(d);localStorage.setItem('magisterio360-leads',JSON.stringify(l));
+document.getElementById('ok').textContent='Registrado. Se abre tu correo para enviarlo y que llegue seguro.';
+location.href='mailto:iria@globalnexorus.com?subject='+encodeURIComponent('Interés Magisterio 360 · '+d.especialidad)+'&body='+encodeURIComponent('Nombre: '+d.nombre+'\nEspecialidad: '+d.especialidad+'\nContacto: '+d.contacto+'\nQuiero: '+d.quiero);});
+document.getElementById('csv').onclick=()=>{const l=leads();const csv='fecha,nombre,especialidad,contacto,quiero\n'+l.map(x=>[x.fecha,x.nombre,x.especialidad,x.contacto,x.quiero].map(v=>'"'+String(v||'').replaceAll('"','""')+'"').join(',')).join('\n');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='interesados-magisterio-360.csv';a.click();};
+</script></body></html>
